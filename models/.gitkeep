@@ -1,0 +1,3 @@
+# 请将模型权重文件 (.pt) 放入此文件夹
+# 推荐模型: yolov8n-building-segmentation.pt
+# 下载地址: https://huggingface.co/keremberke/yolov8n-building-segmentation
